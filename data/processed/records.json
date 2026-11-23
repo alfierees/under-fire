@@ -1,5 +1,5 @@
 {
-  "total_alerts": 161372,
+  "total_alerts": 161374,
   "busiest_day": {
     "date": "2026-02-28",
     "count": 10162
@@ -9,9 +9,9 @@
     "count": 10678
   },
   "longest_quiet_streak": {
-    "weeks": 6,
-    "start_week": "2023-01-30",
-    "end_week": "2023-03-13",
+    "weeks": 7,
+    "start_week": "2026-09-21",
+    "end_week": "2026-11-23",
     "threshold": 5
   },
   "biggest_area_spike": {
@@ -24,8 +24,8 @@
     "count": 30732
   },
   "days_under_attack": {
-    "days_with_alerts": 782,
-    "total_days": 2498,
+    "days_with_alerts": 783,
+    "total_days": 2508,
     "pct": 31
   },
   "major_attack_days": {
